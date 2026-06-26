@@ -1,0 +1,67 @@
+{
+  "index_patterns": [
+    "aurelius-blue-lab*"
+  ],
+  "template": {
+    "settings": {
+      "number_of_shards": 1
+    },
+    "mappings": {
+      "dynamic": true,
+      "properties": {
+        "@timestamp": {
+          "type": "date"
+        },
+        "host.name": {
+          "type": "keyword"
+        },
+        "user.name": {
+          "type": "keyword"
+        },
+        "process.name": {
+          "type": "keyword"
+        },
+        "event.code": {
+          "type": "keyword"
+        },
+        "event.dataset": {
+          "type": "keyword"
+        },
+        "source.ip": {
+          "type": "ip"
+        },
+        "destination.ip": {
+          "type": "ip"
+        },
+        "aurelius.scenario_id": {
+          "type": "keyword"
+        },
+        "aurelius.alert_id": {
+          "type": "keyword"
+        },
+        "message": {
+          "type": "text",
+          "fields": {
+            "keyword": {
+              "type": "keyword",
+              "ignore_above": 1024
+            }
+          }
+        },
+        "process.command_line": {
+          "type": "text",
+          "fields": {
+            "keyword": {
+              "type": "keyword",
+              "ignore_above": 2048
+            }
+          }
+        }
+      }
+    }
+  },
+  "priority": 500,
+  "_meta": {
+    "description": "Synthetic Aurelius Blue Team lab template"
+  }
+}
