@@ -6,6 +6,31 @@ Todos los eventos, nombres, rutas, IPs, usuarios, hosts y evidencias son fictici
 
 ---
 
+## Requisitos
+
+Antes de ejecutar el laboratorio, asegúrate de tener instalado lo siguiente:
+
+* **Docker**
+* **Docker Compose**
+* **curl**
+
+Este laboratorio utiliza Docker para levantar Elasticsearch y Kibana localmente mediante el archivo `docker-compose.yml` incluido en el proyecto.
+
+Puedes verificar que Docker esté instalado con:
+
+```bash
+docker --version
+```
+
+Y verificar Docker Compose con:
+
+```bash
+docker compose version
+```
+
+---
+
+
 ## Archivos principales
 
 ### `alerts/`

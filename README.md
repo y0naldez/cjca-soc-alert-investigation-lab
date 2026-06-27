@@ -6,6 +6,31 @@ All events, names, paths, IP addresses, users, hosts, and evidence are fictional
 
 ---
 
+## Requirements
+
+Before running the lab, make sure you have the following installed:
+
+* **Docker**
+* **Docker Compose**
+* **curl**
+
+This lab uses Docker to run Elasticsearch and Kibana locally through the provided `docker-compose.yml` file.
+
+You can verify that Docker is installed with:
+
+```bash
+docker --version
+```
+
+And verify Docker Compose with:
+
+```bash
+docker compose version
+```
+
+
+---
+
 ## Main Files
 
 ### `alerts/`
